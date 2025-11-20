@@ -1,0 +1,37 @@
+{
+  // Python 基础配置
+  "python.pythonPath": "C:\\Users\\Payne\\AppData\\Local\\Programs\\Python\\Python39\\python.exe",
+  "python.analysis.typeCheckingMode": "basic",
+  "python.languageServer": "Pylance",
+
+  // 保存自动格式化
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": true
+  },
+
+  // 建议弹出体验
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": true,
+    "strings": true
+  },
+  "editor.suggest.snippetsPreventQuickSuggestions": false,
+  "editor.suggestSelection": "first",
+
+  // Notebook 体验
+  "jupyter.notebookFileRoot": "${workspaceFolder}",
+  "jupyter.askForKernelRestart": false,
+
+  // Git 体验
+  "git.enableSmartCommit": true,
+  "git.confirmSync": false,
+
+  // 如果你装了 GitHub Copilot（基于 Codex）
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": true,
+    "markdown": true,
+    "python": true
+  }
+}

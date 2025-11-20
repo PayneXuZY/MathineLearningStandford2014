@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scikit-learn        # 用来对比你手写回归的结果
+jupyter
+seaborn             # 画图更好看，可选
+statsmodels        # 统计分析，可选
+kagglehub          # 用来下载Kaggle数据集，可选
+notebook           # Jupyter Notebook的依赖，可选
+ipykernel         # Jupyter Notebook的依赖，可选
+
+

@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run main",
+      "type": "shell",
+      "command": "python src/linear_regression.py",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run tests",
+      "type": "shell",
+      "command": "pytest -q",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Git add & commit",
+      "type": "shell",
+      "command": "git add . && git commit -m \"Update project\"",
+      "problemMatcher": []
+    }
+  ]
+}
